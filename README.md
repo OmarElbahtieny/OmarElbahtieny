@@ -31,7 +31,7 @@ My next goal is data governance, so the numbers are right from the start.
 
 ---
 
-## 🗂 Case Files: real work at Mersal Foundation
+## 🗂 Case Files: real work
 
 | # | Project | Tools | Status |
 |:---:|---|---|---|
@@ -42,7 +42,7 @@ My next goal is data governance, so the numbers are right from the start.
 | 05 | **[Find any beneficiary, in under a minute](https://github.com/OmarElbahtieny/beneficiary-search-power-bi)**<br>One Power BI search across 50,000+ cases for the Call Center, by any of 7 identifiers. | Excel · Power Query · Power BI | ✅ In use |
 | 06 | **[From fixing data to preventing errors](https://github.com/OmarElbahtieny/data-governance-program-2027)**<br>A 2027 data governance program: data dictionary, quality rules, validation at entry and scorecards. | Excel · Power Query · Power BI · SQL Server · Odoo · Forms | 🗓 Planned |
 
-> These repositories hold documentation and blurred or fictional screenshots only. No internal data is published, to protect Mersal Foundation and its beneficiaries' privacy.
+> These repositories hold documentation and blurred or fictional screenshots only. No internal data is published, to protect beneficiaries' privacy.
 
 ### 🧪 Practice projects
 
@@ -77,7 +77,7 @@ My next goal is data governance, so the numbers are right from the start.
 ### 📍 Data Analyst & BI Developer, Mersal Foundation · Cairo
 **Feb 2025 – Present · leading a six-person data team since June 2025**
 
-- Led the ten-year data model: **21 service files and 634,405 rows**, completed and approved in December 2026
+- Led the ten-year data model with the Information Center team: **21 service files and 634,405 rows**, completed and approved in December 2026
 - Designed and built **D.B_Mersal**, the central SQL Server database, now holding **640,000+ service rows**
 - Cut the monthly reporting cycle by **75%**, from 3–4 days to 1 day
 - Built Power BI dashboards for management and a beneficiary search across **50,000+ cases** for the Call Center
